@@ -7,11 +7,11 @@ GitHub username: @jnerlherms
 Write each answer BEFORE you run the code. Do not change an answer after you run it:
 a wrong prediction with a correct explanation of what really happened still earns 1 point.
 
-P1: B
-P2: B
-P3: C
-P4: A
-P5:
+P1: B, because on the names column within the Network tab, there is only 2 appearances of the "question.json"
+P2: B, because of the wrong callout for the "questions.json" which results to "Could not load the questions"
+P3: C, because of the spelling mistake, the trace back for the dispatch() could not trigger.
+P4: A, because of the file "Questions.jsx" which shows the correct answers when the user clicks one of the 4 options and shows red on the selected option if wrong and the rest of the options will be faded out.
+P5: B, because of the focus() which triggers the Uncaught TypeError which cannot read the properties of the chosen null during the onClick() event
 P6:
 P7:
 P8:
