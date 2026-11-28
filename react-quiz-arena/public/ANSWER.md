@@ -10,7 +10,7 @@ a wrong prediction with a correct explanation of what really happened still earn
 P1: B
 P2: B
 P3: C
-P4:
+P4: A
 P5:
 P6:
 P7:
