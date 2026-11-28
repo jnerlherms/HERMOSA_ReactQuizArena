@@ -42,3 +42,6 @@ Bug 4:
 - Fix: made a new array with the spread operator.
 
 Bug 5:
+- Saw: a lone 0 appeared under the buttons before any badge was earned.
+- Why: badges.length is 0, which evaluates to 0. React does not render false or null, but it does render the number 0.
+- Fix: made the condition a real boolean
