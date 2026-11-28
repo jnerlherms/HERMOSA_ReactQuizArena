@@ -22,7 +22,14 @@ P10: B, because if SettingsContext.js uses createContext(null), Header sits outs
 For each bug: what you saw, why it happened, and how you fixed it.
 
 Bug 1:
+- Saw: the page was blank and the Console said "Too many re-renders".
+- Why: onClick={giveBonus()} calls the function while rendering. It sets state during render, which re-renders, which calls it again and repeats the calling.
+- Fix: pass the function to itself.
+
 Bug 2:
+
 Bug 3:
+
 Bug 4:
+
 Bug 5:
