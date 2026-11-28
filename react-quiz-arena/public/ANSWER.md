@@ -32,7 +32,9 @@ Bug 2:
 - Fix: moved NameField outside PlayerCard and passed value and onChange as props.
 
 Bug 3:
-
+- Saw: clicking Bonus +5 XP added only 1 XP.
+- Why: xp is a snapshot for the current render. All five xp calls used the same value, so they all set the same number.
+- Fix: used an updater form, so each call builds on the latest value.
 
 Bug 4:
 
