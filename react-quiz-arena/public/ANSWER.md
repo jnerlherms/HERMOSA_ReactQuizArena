@@ -16,7 +16,7 @@ P6: B, because <Timer> only shows while status is 'active', so it disregards on 
 P7: B, because it sets the interval to a faster tick resulting to a countdown of 2 seconds in every 1 second.
 P8: B, because each useLocalStorage runs its own useState, so the two components have separate states
 P9: C, because each of the letter of "Ana" being pressed,it re-renders the Leaderboard, and Strict Mode renders twice in development, so 3 × 2 = 6
-P10: 
+P10: B, because if SettingsContext.js uses createContext(null), Header sits outside the provider and useContext returns null
 
 ## Part C · Bug hunt
 For each bug: what you saw, why it happened, and how you fixed it.
