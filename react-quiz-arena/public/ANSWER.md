@@ -37,6 +37,8 @@ Bug 3:
 - Fix: used an updater form, so each call builds on the latest value.
 
 Bug 4:
-
+- Saw: clicking Earn a badge did nothing until something else re-rendered the page, like typing in the name box.
+- Why: badges.push changed the existing array, and setBadges received that same array. React compares by reference, saw no change, and skipped the re-render.
+- Fix: made a new array with the spread operator.
 
 Bug 5:
