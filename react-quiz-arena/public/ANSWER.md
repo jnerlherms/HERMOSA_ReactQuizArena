@@ -27,9 +27,14 @@ Bug 1:
 - Fix: pass the function to itself.
 
 Bug 2:
+- Saw: the name box lost focus after every letter I typed.
+- Why: NameField was defined inside PlayerCard. Every render created a brand-new component type, so React unmounted the old input and mounted a new one.
+- Fix: moved NameField outside PlayerCard and passed value and onChange as props.
 
 Bug 3:
 
+
 Bug 4:
+
 
 Bug 5:
