@@ -14,8 +14,8 @@ P4: A, because of the file "Questions.jsx" which shows the correct answers when 
 P5: B, because of the focus() which triggers the Uncaught TypeError which cannot read the properties of the chosen null during the onClick() event
 P6: B, because <Timer> only shows while status is 'active', so it disregards on the finish screen and React runs the effect's cleanup
 P7: B, because it sets the interval to a faster tick resulting to a countdown of 2 seconds in every 1 second.
-P8:
-P9:
+P8: B, because each useLocalStorage runs its own useState, so the two components have separate states
+P9: 
 P10:
 
 ## Part C · Bug hunt
