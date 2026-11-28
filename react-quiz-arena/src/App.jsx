@@ -54,7 +54,7 @@ function App() {
                     )}
                     {status === 'ready' && (
                         <StartScreen
-                            count={questions.length}
+                            count={questions}
                             scores={scores}
                             dispatch={dispatch}
                         />
