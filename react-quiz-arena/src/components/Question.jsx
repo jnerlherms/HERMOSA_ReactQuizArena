@@ -10,10 +10,27 @@ function optionClass(i, answer, correct) {
 
 function Question({ question, answer, isLast, dispatch }) {
     const nextRef = useRef(null)
+    const optionCount = question.options.length
 
     useEffect(() => {
         if (answer !== null) nextRef.current.focus()
     }, [answer])
+
+    useEffect(() => {
+        function handleKeyDown(e) {
+            if (answer !== null) return
+            if (e.ctrlKey || e.metaKey || e.altKey) return
+
+            const number = Number(e.key)
+            if (!Number.isInteger(number)) return
+            if (number < 1 || number > optionCount) return
+
+            dispatch({ type: 'answer', option: number - 1 })
+        }
+
+        window.addEventListener('keydown', handleKeyDown)
+        return () => window.removeEventListener('keydown', handleKeyDown)
+    }, [answer, optionCount, dispatch])
 
     let nextLabel = 'Next'
     if (isLast) nextLabel = 'Finish'
@@ -36,6 +53,7 @@ function Question({ question, answer, isLast, dispatch }) {
                             optionClass(i, answer, question.answer)
                         }
                     >
+                        <span className="mr-3 font-bold text-stone-400">{i + 1}</span>
                         {option}
                     </button>
                 ))}
