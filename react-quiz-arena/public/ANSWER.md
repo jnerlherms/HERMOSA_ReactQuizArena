@@ -12,8 +12,8 @@ P2: B, because of the wrong callout for the "questions.json" which results to "C
 P3: C, because of the spelling mistake, the trace back for the dispatch() could not trigger.
 P4: A, because of the file "Questions.jsx" which shows the correct answers when the user clicks one of the 4 options and shows red on the selected option if wrong and the rest of the options will be faded out.
 P5: B, because of the focus() which triggers the Uncaught TypeError which cannot read the properties of the chosen null during the onClick() event
-P6:
-P7:
+P6: B, because <Timer> only shows while status is 'active', so it disregards on the finish screen and React runs the effect's cleanup
+P7: B, because it sets the interval to a faster tick resulting to a countdown of 2 seconds in every 1 second.
 P8:
 P9:
 P10:
